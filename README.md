@@ -8,6 +8,10 @@
   Mod menus, homebrew tools and decompiled sources for PlayStation consoles &ndash; built and shared by the RaavaFramework Team.
 </p>
 
+<p align="center">
+  <a href="https://discord.gg/raava-framework"><img src="https://img.shields.io/badge/Discord-Join%20the%20Raava%20Framework%20server-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
 ---
 
 ### Projects
